@@ -1,0 +1,5 @@
+project: savantenvs/xori
+target: simple
+
+cmds:
+  - cmd: /mayhem/simple
